@@ -1,0 +1,24 @@
+# Fotos fuente locales; assets/ contiene las copias usadas en el sitio
+/15 años/
+/50 años/
+/adulto hombre/
+/BABY SHOWER/
+/BAUTIZO/
+/CORPORATIVOS/
+/CUMPLEAÑO MUJER/
+/infantil/
+/MATRIMONIOS/
+/PROMOS/
+/REVELACION DE GENERO/
+/TOLDOS/
+/20251212_114553.jpg
+/WhatsApp Image 2026-12-22 at 10.30.03 PM.jpeg
+
+# Videos locales no utilizados; excepciones para los clips publicados en el catálogo
+*.mp4
+!/assets/aniversarios/50-anios-celebracion.mp4
+!/assets/adulto-hombre/2026-04-27-220743147.mp4
+!/assets/adulto-hombre/2026-05-02-180557794.mp4
+!/assets/corporativos/evento-corporativo.mp4
+!/assets/cumpleanos/video-cumpleanos-mujer-web.mp4
+!/assets/bodas/matrimonio-video-web.mp4

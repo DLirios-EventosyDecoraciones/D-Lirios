@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ed">
+  <meta name="description" content="Decoraciones para bodas, cumpleaños y momentos especiales en Huamachuco. Diseñamos contigo en D'Lirios.">
+  <title>D'Lirios | Eventos y decoraciones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalogo">Ir al catálogo</a>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="D'Lirios, inicio">
+      <span class="brand-mark" aria-hidden="true">D<span>✳</span></span>
+      <span class="brand-copy"><strong>D'Lirios</strong><small>EVENTOS & DECORACIONES</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#catalogo">Decoraciones</a>
+      <a href="#cotizador">Cotizador</a>
+      <span class="coverage-note">Huamachuco y alrededores</span>
+    </nav>
+    <a class="header-cta" href="https://wa.me/51913449148" target="_blank" rel="noreferrer" aria-label="Escríbenos por WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.8a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.4-4.9a8.4 8.4 0 1 1 16.1-3.8Z"/><path d="M8.8 8.2c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.3-.1.6.4.8 1.1 1.5 1.9 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.4 0 .3-.2 1.2-.8 1.6-.5.4-1.1.6-1.8.4-.7-.1-1.7-.5-2.9-1.5-1.5-1.3-2.4-2.8-2.7-3.5-.3-.8 0-1.5.3-2Z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </header>
+
+  <main id="inicio">
+    <section class="intro-shell" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <p class="eyebrow"><span></span> HUAMACHUCO · LA LIBERTAD</p>
+        <h1 id="intro-title">Un día especial<br>merece <em>algo único.</em></h1>
+        <p class="intro-text">Creamos escenarios con intención, color y mucho cariño. Encuentra tu inspiración y arma una cotización a tu medida.</p>
+        <a class="text-link" href="#catalogo">Explorar decoraciones <span aria-hidden="true">↘</span></a>
+        <div class="intro-detail"><span class="detail-rule"></span><span>Celebraciones hechas para recordar</span></div>
+      </div>
+      <div class="intro-visual">
+        <img src="assets/branding/dlirios-logo.jpeg" alt="Logo de D'Lirios, Eventos y Decoraciones, hacemos realidad tus momentos" fetchpriority="high">
+        <div class="visual-caption"><span>01 / INSPIRACIÓN</span><strong>Detalles que cuentan<br>vuestra historia.</strong></div>
+        <span class="visual-stamp" aria-hidden="true">D<br><i>✳</i></span>
+      </div>
+      <div class="intro-side-note"><span>✳</span> DISEÑAMOS CADA DETALLE CONTIGO</div>
+    </section>
+
+    <section class="catalog-layout" id="catalogo" aria-label="Catálogo y cotizador">
+      <div class="catalog-main">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">NUESTRO TRABAJO</p>
+            <h2>Ideas para celebrar</h2>
+          </div>
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4.2 4.2"/></svg>
+            <input id="search-input" type="search" placeholder="Buscar decoración" aria-label="Buscar decoración">
+          </label>
+        </div>
+        <div class="filter-row" id="category-filters" aria-label="Filtrar por categoría"></div>
+        <div class="catalog-status" id="catalog-status" aria-live="polite"></div>
+        <div class="product-grid" id="product-grid"></div>
+      </div>
+
+      <aside class="quote-panel" id="cotizador" aria-labelledby="quote-title">
+        <div class="quote-panel-head">
+          <div>
+            <p class="eyebrow">TU CELEBRACIÓN</p>
+            <h2 id="quote-title">Mi cotización <span class="quote-count" id="quote-count">0</span></h2>
+          </div>
+          <button class="icon-button quote-close" id="quote-close" type="button" aria-label="Cerrar cotizador">×</button>
+        </div>
+        <div class="quote-items" id="quote-items" aria-live="polite"></div>
+        <div class="quote-empty" id="quote-empty">
+          <span class="empty-flower" aria-hidden="true">✳</span>
+          <strong>Tu lista empieza aquí</strong>
+          <p>Agrega una decoración y personaliza los detalles para tu evento.</p>
+        </div>
+        <form id="quote-form" novalidate>
+          <div class="form-section-title"><span>01</span> Cuéntanos del evento</div>
+          <label class="field-label" for="client-name">Tu nombre <span>(opcional)</span></label>
+          <input class="form-control" id="client-name" name="name" type="text" autocomplete="name" placeholder="¿Cómo te llamas?">
+          <label class="field-label" for="event-type">Tipo de celebración</label>
+          <select class="form-control" id="event-type" name="eventType">
+            <option value="">Elige una ocasión</option>
+            <option>Boda</option><option>Cumpleaños</option><option>Quinceañero/a</option>
+            <option>Baby shower</option><option>Bautizo</option><option>Revelación de género</option>
+            <option>Evento corporativo</option><option>Otro evento</option>
+          </select>
+          <div class="field-pair">
+            <div><label class="field-label" for="event-date">Fecha <b>*</b></label><input class="form-control" id="event-date" name="date" type="date" required></div>
+            <div><label class="field-label" for="guest-count">Invitados</label><input class="form-control" id="guest-count" name="guests" type="number" min="1" inputmode="numeric" placeholder="Aprox."></div>
+          </div>
+          <label class="field-label" for="event-place">Lugar o distrito <b>*</b></label>
+          <input class="form-control" id="event-place" name="place" type="text" autocomplete="address-level2" placeholder="Ej. Huamachuco" required>
+          <p class="form-error" id="form-error" role="alert"></p>
+          <div class="estimate-box">
+            <div><span>Estimado referencial</span><small>Traslado y montaje por confirmar</small></div>
+            <strong id="quote-total">S/ 0</strong>
+          </div>
+          <p class="quote-disclaimer">El monto es una referencia. El traslado, montaje y flores naturales especiales se confirman según el lugar, la fecha y la disponibilidad.</p>
+          <button class="send-quote" type="submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.8a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.4-4.9a8.4 8.4 0 1 1 16.1-3.8Z"/><path d="m8.8 8.2 1.2-.5 1.1 2.1-.7.8c.6 1.1 1.3 1.8 2.4 2.4l.8-.7 2.1 1.1-.5 1.2c-.2.5-.8.8-1.4.7-2.7-.5-5.3-3.1-5.8-5.8-.1-.6.2-1.2.8-1.4Z"/></svg>
+            Enviar cotización por WhatsApp <span aria-hidden="true">↗</span>
+          </button>
+          <p class="privacy-note">Al continuar, se abrirá WhatsApp con el resumen de tu solicitud.</p>
+        </form>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">D<span>✳</span></span><span class="brand-copy"><strong>D'Lirios</strong><small>EVENTOS & DECORACIONES</small></span></a>
+    <p>Momentos especiales, preparados con amor.</p>
+    <span>Huamachuco y alrededores · <span id="current-year"></span></span>
+  </footer>
+
+  <button class="mobile-quote-button" id="mobile-quote-button" type="button" aria-controls="cotizador" aria-expanded="false">
+    <span class="mobile-bag-icon" aria-hidden="true">＋</span><span>Mi cotización</span><b id="mobile-quote-count">0</b><strong id="mobile-quote-total">S/ 0</strong>
+  </button>
+  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
+  <dialog class="image-dialog" id="image-dialog" aria-label="Vista ampliada de la decoración">
+    <button class="icon-button dialog-close" id="dialog-close" type="button" aria-label="Cerrar imagen">×</button>
+    <div class="dialog-media">
+      <img id="dialog-image" src="" alt="" draggable="false">
+      <video id="dialog-video" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="metadata" hidden></video>
+    </div>
+    <div class="dialog-caption"><strong id="dialog-title"></strong><span id="dialog-category"></span></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
