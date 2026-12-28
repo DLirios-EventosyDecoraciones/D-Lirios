@@ -52,6 +52,11 @@ h1, h2, p { margin-top: 0; }
 .intro-text { max-width: 390px; margin-bottom: 23px; color: #59665c; font-size: 13px; line-height: 1.8; }
 .text-link { display: inline-flex; align-items: center; gap: 9px; color: var(--green-dark); font-size: 12px; font-weight: 700; transition: color .2s; }
 .text-link span { font-size: 17px; }
+.intro-actions { display: flex; align-items: center; gap: 16px; }
+.social-link { display: inline-flex; min-height: 34px; align-items: center; gap: 7px; color: var(--green-dark); font-size: 10px; font-weight: 700; }
+.social-link svg { width: 19px; height: 19px; fill: currentColor; }
+.tiktok-link { padding: 0 10px; border: 1px solid #cbd3c7; border-radius: 2px; transition: border-color .18s, background .18s, color .18s; }
+.tiktok-link:hover { border-color: var(--green); background: var(--green); color: white; }
 .intro-detail { display: flex; align-items: center; gap: 11px; margin-top: 42px; color: #7d8277; font-size: 10px; }
 .detail-rule { width: 35px; height: 1px; background: #b6bdb0; }
 .intro-visual { position: relative; width: 100%; max-width: 570px; height: 350px; justify-self: end; animation: enter-up .75s .08s ease both; }
@@ -156,6 +161,8 @@ h1, h2, p { margin-top: 0; }
 .footer-brand .brand-mark { width: 35px; height: 35px; font-size: 20px; }
 .footer-brand .brand-copy strong { font-size: 18px; }
 .site-footer p, .site-footer > span { margin: 0; color: #777d73; font-size: 10px; }
+.footer-meta { display: flex; align-items: center; gap: 13px; color: #777d73; font-size: 10px; }
+.footer-tiktok { min-height: 30px; }
 .mobile-quote-button, .drawer-backdrop { display: none; }
 
 .image-dialog { position: fixed; width: min(92vw, 900px); max-width: none; max-height: 90vh; overflow: visible; padding: 0; border: 0; background: var(--surface); box-shadow: var(--shadow); }
@@ -200,6 +207,7 @@ img, video { -webkit-user-drag: none; user-select: none; }
   .intro-copy .eyebrow { margin-bottom: 12px; font-size: 8px; }
   .intro-text { max-width: 450px; margin-bottom: 17px; font-size: 12px; }
   .intro-detail { display: none; }
+  .intro-actions { align-items: flex-start; flex-wrap: wrap; gap: 10px; }
   .intro-visual { width: calc(100% - 10px); max-width: 580px; height: clamp(230px, 67vw, 340px); justify-self: start; margin: 0 10px 0 0; }
   .intro-visual::before { top: -8px; right: -8px; }
   .visual-caption { width: 72%; min-height: 84px; padding: 12px 15px; }
@@ -245,6 +253,7 @@ img, video { -webkit-user-drag: none; user-select: none; }
   .site-footer .brand { width: 100%; justify-content: center; }
   .site-footer p { width: 100%; }
   .site-footer > span { font-size: 9px; }
+  .footer-meta { width: 100%; flex-direction: column; gap: 7px; }
   .toast { right: 12px; bottom: 70px; }
   .image-dialog.has-video .dialog-media { grid-template-columns: minmax(0, 1fr); max-height: 78vh; overflow-y: auto; }
   .image-dialog.has-video .dialog-media > img, .image-dialog.has-video .dialog-media > video { max-height: 36vh; }
